@@ -180,3 +180,4 @@ Note: `04b_cost_threshold.ipynb` needs `results/oof_predictions.csv`, which `04_
 ```
 
 > **Language note:** code, identifiers and chart titles are in English. The explanations inside the notebooks, the audit report, the project log and the Word report are written in Turkish.
+
