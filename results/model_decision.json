@@ -1,0 +1,17 @@
+{
+  "best_model": "LogisticRegression",
+  "threshold": 0.5,
+  "threshold_criterion": "user decision 2026-12-12: 0.50 (cost analysis: 0.37 optimal at 100% campaign success, but difference vs 0.50 not significant and 0.50 more robust)",
+  "model_choice_reason": "tie in CV (ROC-AUC 0.846 vs 0.850, std 0.013); simpler, interpretable model chosen by user",
+  "best_params": {
+    "LogisticRegression": {
+      "model__C": 30
+    },
+    "HistGradientBoosting": {
+      "model__learning_rate": 0.1,
+      "model__max_depth": 1,
+      "model__max_iter": 500
+    }
+  },
+  "total_charges_kept": true
+}

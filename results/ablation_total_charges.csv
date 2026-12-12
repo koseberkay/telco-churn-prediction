@@ -1,0 +1,9 @@
+model,metric,with_TC,without_TC,mean_diff,diff_std
+LogisticRegression,roc_auc,0.8461,0.8446,-0.0015,0.0009
+LogisticRegression,pr_auc,0.6589,0.656,-0.003,0.0028
+LogisticRegression,recall,0.8,0.7926,-0.0074,0.009
+LogisticRegression,f1,0.6272,0.6255,-0.0017,0.0043
+HistGradientBoosting,roc_auc,0.8498,0.849,-0.0008,0.0008
+HistGradientBoosting,pr_auc,0.6675,0.6652,-0.0023,0.002
+HistGradientBoosting,recall,0.8207,0.8174,-0.0033,0.0071
+HistGradientBoosting,f1,0.6337,0.6318,-0.0018,0.0071

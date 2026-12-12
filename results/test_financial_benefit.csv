@@ -1,0 +1,4 @@
+campaign_success_rate,model_benefit_per_customer,contact_everyone,contact_nobody
+1.0,0.627,0.327,0.0
+0.7,0.315,-0.071,0.0
+0.5,0.108,-0.336,0.0
